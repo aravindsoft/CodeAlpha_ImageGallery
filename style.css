@@ -1,0 +1,126 @@
+/* style.css – complete gallery styles */
+body {
+    font-family: Arial, sans-serif;
+    background: #e6f0fa;
+    padding: 20px;
+    margin: 0;
+}
+
+.container {
+    max-width: 700px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-top: 0;
+    font-weight: 400;
+}
+
+.filter-buttons {
+    text-align: center;
+    margin: 15px 0;
+}
+
+.filter-btn {
+    padding: 5px 18px;
+    margin: 3px;
+    border: none;
+    background: #bdc3c7;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.2s, color 0.2s, transform 0.1s;
+}
+
+.filter-btn:hover {
+    background: #a8b0b8;
+}
+
+.filter-btn.active {
+    background: #3498db;
+    color: white;
+    box-shadow: 0 2px 6px rgba(52,152,219,0.3);
+}
+
+.main-image {
+    width: 100%;
+    height: 350px;
+    background: #ecf0f1;
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;
+}
+
+.main-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.25s ease;
+}
+
+.nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255,255,255,0.8);
+    border: none;
+    padding: 8px 14px;
+    font-size: 22px;
+    cursor: pointer;
+    border-radius: 50%;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: background 0.2s, transform 0.15s;
+}
+
+.nav-btn:hover {
+    background: white;
+    transform: translateY(-50%) scale(1.05);
+}
+
+.prev-btn {
+    left: 12px;
+}
+
+.next-btn {
+    right: 12px;
+}
+
+.thumbnails {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.thumb {
+    width: 80px;
+    height: 80px;
+    border-radius: 6px;
+    cursor: pointer;
+    border: 3px solid #bdc3c7;
+    object-fit: cover;
+    transition: border-color 0.2s, transform 0.15s;
+}
+
+.thumb:hover {
+    transform: scale(1.03);
+}
+
+.thumb.active {
+    border-color: #3498db;
+    box-shadow: 0 2px 8px rgba(52,152,219,0.25);
+}
+
+.footer {
+    text-align: center;
+    margin-top: 15px;
+    color: #7f8c8d;
+    font-size: 14px;
+}

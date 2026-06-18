@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Image Gallery · separated</title>
+    <!-- CSS (separated) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>📸 My Gallery</h1>
+    
+    <div class="filter-buttons">
+        <button class="filter-btn active" onclick="filterImages('all')">All</button>
+        <button class="filter-btn" onclick="filterImages('nature')">Nature</button>
+        <button class="filter-btn" onclick="filterImages('city')">City</button>
+        <button class="filter-btn" onclick="filterImages('abstract')">Abstract</button>
+    </div>
+    
+    <div class="main-image">
+        <img id="mainImg" src="https://picsum.photos/seed/1/700/400" alt="main image">
+        <button class="nav-btn prev-btn" onclick="changeImage(-1)">‹</button>
+        <button class="nav-btn next-btn" onclick="changeImage(1)">›</button>
+    </div>
+    
+    <div class="thumbnails" id="thumbContainer"></div>
+    
+    <div class="footer">Click on thumbnails to change image</div>
+</div>
+
+<!-- JavaScript (separated) -->
+<script src="script.js"></script>
+
+</body>
+</html>
